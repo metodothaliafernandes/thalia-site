@@ -31,9 +31,6 @@ window.addEventListener('scroll',onS,{passive:true});window.addEventListener('re
 })();
 }
 
-(function(){var b=document.getElementById('tf-ck');if(!b)return;var k='tf-cookie-ok',seen=false;try{seen=localStorage.getItem(k)==='1'}catch(e){}
-if(!seen)b.classList.add('on');var ok=document.getElementById('tf-ck-ok');if(ok)ok.addEventListener('click',function(){try{localStorage.setItem(k,'1')}catch(e){}b.classList.remove('on')});})();
-
 /* ---- Movimento extra (barra de progresso, cabeçalho, imagens, secções) ---- */
 (function(){
 var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
