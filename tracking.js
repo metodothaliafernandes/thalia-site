@@ -1,7 +1,7 @@
 /* Hub Advance Solutions — medição para anúncios (só depois de a pessoa aceitar) */
 (function () {
   /* PREENCHER depois de criar os IDs. Se ficarem vazios, nada é carregado. */
-  var PIXEL_ID = '';   /* ID do pixel da Meta (só números) */
+  var PIXEL_ID = '1449584736826546';   /* ID do pixel da Meta (só números) */
   var GA4_ID = 'G-YX6SPZ10E8';     /* ID de medição do GA4, ex.: G-XXXXXXXXXX */
 
   var KEY = 'tf-consent';
