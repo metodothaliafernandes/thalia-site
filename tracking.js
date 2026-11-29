@@ -2,7 +2,7 @@
 (function () {
   /* PREENCHER depois de criar os IDs. Se ficarem vazios, nada é carregado. */
   var PIXEL_ID = '';   /* ID do pixel da Meta (só números) */
-  var GA4_ID = '';     /* ID de medição do GA4, ex.: G-XXXXXXXXXX */
+  var GA4_ID = 'G-YX6SPZ10E8';     /* ID de medição do GA4, ex.: G-XXXXXXXXXX */
 
   var KEY = 'tf-consent';
   var started = false;
